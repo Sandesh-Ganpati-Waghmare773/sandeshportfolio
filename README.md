@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Personal Portfolio – Sandesh Waghmare
 
-## Getting Started
+Welcome to my personal portfolio repository! This website showcases my technical skills, projects, certifications, and professional journey as an **AI Full Stack Developer**.
 
-First, run the development server:
+🌐 **Live Portfolio:** [Visit My Portfolio](https://sandeshportfolio-sandy.vercel.app)
+
+## 👨‍💻 About the Project
+
+This portfolio is designed to present my development skills, real-world projects, technical achievements, and experience through a modern and interactive web experience.
+
+It highlights my journey in Full Stack Development, problem-solving, and exploring AI integration.
+
+## ✨ Features
+
+- **Home:** Introduction and professional overview.
+- **About:** My background, education, and development journey.
+- **Skills:** Interactive and grid-based skill visualization.
+- **Projects:** Showcase of websites, applications, Google Business Profile projects, and AI agents.
+- **Certificates:** Internship, research and publication, and course completion certificates.
+- **Contact:** Connect with me through the contact section.
+- **Animations:** Smooth animations and interactive UI elements.
+- **Responsive Design:** Optimized for desktop, tablet, and mobile devices.
+
+## 🛠️ Tech Stack
+
+| Category          | Technologies                        |
+| ----------------- | ----------------------------------- |
+| Frontend          | React.js, Next.js                   |
+| Programming       | JavaScript, TypeScript              |
+| Styling           | HTML5, CSS3, Tailwind CSS           |
+| Backend           | Node.js, Next.js API Route Handlers |
+| Animation         | Framer Motion, GSAP                 |
+| Icons             | Lucide React                        |
+| Email Integration | Resend                              |
+| Deployment        | Vercel                              |
+
+## 📂 Project Structure
+
+```text
+portfolio/
+├── public/
+├── src/
+│   ├── app/
+│   ├── components/
+│   └── ...
+├── package.json
+├── tsconfig.json
+└── README.md
+```
+
+## ⚙️ Run Locally
+
+Follow these steps to run the project on your local machine.
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd portfolio
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**5. Open in your browser**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎯 My Projects
 
-## Learn More
+Some of the projects showcased in my portfolio include:
 
-To learn more about Next.js, take a look at the following resources:
+- Personal Portfolio Website
+- Pune Air Action Hub – NGO Website
+- Full Stack Development Projects
+- Other web development and AI-related projects
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 👨‍🎓 About Me
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+I'm an aspiring **AI Full Stack Developer** pursuing my engineering education at Pimpri Chinchwad College of Engineering, Pune.
 
-## Deploy on Vercel
+- 💻 Interested in Full Stack Development and AI Integration.
+- 🚀 Web Development Intern at Pune Air Action Hub and Cognify.
+- 🏆 Participated in Smart India Hackathon and Anantya Hackathon.
+- 🧩 Solved 50+ problems on LeetCode.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+⭐ If you find this project interesting, feel free to explore the repository!
+
+**Built with ❤️ by Sandesh Waghmare**
